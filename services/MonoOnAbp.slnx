@@ -1,7 +1,4 @@
 <Solution>
-    <Configurations>
-        <Platform Name="Any CPU" />
-    </Configurations>
     <Folder Name="/src/">
         <Project Path="src/MonoOnAbp.Domain/MonoOnAbp.Domain.csproj" />
         <Project Path="src/MonoOnAbp.Application/MonoOnAbp.Application.csproj" />
@@ -12,6 +9,9 @@
         <Project Path="src/MonoOnAbp.HttpApi.Client/MonoOnAbp.HttpApi.Client.csproj" />
         <Project Path="src/MonoOnAbp.HttpApi.Host/MonoOnAbp.HttpApi.Host.csproj" />
         <Project Path="src/MonoOnAbp.DbMigrator/MonoOnAbp.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/src/modules/">
+        <Project Path="../modules/Abp.EntityFrameworkCore.MySQL.Microting/src/Abp.EntityFrameworkCore.MySQL.Microting/Abp.EntityFrameworkCore.MySQL.Microting.csproj" />
     </Folder>
     <Folder Name="/test/">
         <Project Path="test/MonoOnAbp.Application.Tests/MonoOnAbp.Application.Tests.csproj" />
