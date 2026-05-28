@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/MonoOnAbp.Domain/MonoOnAbp.Domain.csproj" />
+        <Project Path="src/MonoOnAbp.Application/MonoOnAbp.Application.csproj" />
+        <Project Path="src/MonoOnAbp.EntityFrameworkCore/MonoOnAbp.EntityFrameworkCore.csproj" />
+        <Project Path="src/MonoOnAbp.Domain.Shared/MonoOnAbp.Domain.Shared.csproj" />
+        <Project Path="src/MonoOnAbp.Application.Contracts/MonoOnAbp.Application.Contracts.csproj" />
+        <Project Path="src/MonoOnAbp.HttpApi/MonoOnAbp.HttpApi.csproj" />
+        <Project Path="src/MonoOnAbp.HttpApi.Client/MonoOnAbp.HttpApi.Client.csproj" />
+        <Project Path="src/MonoOnAbp.HttpApi.Host/MonoOnAbp.HttpApi.Host.csproj" />
+        <Project Path="src/MonoOnAbp.DbMigrator/MonoOnAbp.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/MonoOnAbp.Application.Tests/MonoOnAbp.Application.Tests.csproj" />
+        <Project Path="test/MonoOnAbp.EntityFrameworkCore.Tests/MonoOnAbp.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/MonoOnAbp.TestBase/MonoOnAbp.TestBase.csproj" />
+        <Project Path="test/MonoOnAbp.Domain.Tests/MonoOnAbp.Domain.Tests.csproj" />
+        <Project Path="test/MonoOnAbp.HttpApi.Client.ConsoleTestApp/MonoOnAbp.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>
